@@ -1,0 +1,88 @@
+@import url("https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import "tailwindcss";
+
+:root {
+  --fira: "Fira Sans", sans-serif;
+  --yellow-shadow: #fec90b4d;
+}
+
+@theme {
+  --color-light-gray: #a2a2a2;
+  --color-yellow: #fec80b;
+  --color-gray-low: #f9f9f9;
+  --color-yellow-hov: #ffd43a;
+  --color-yellow-shadow: #fec80b66;
+}
+
+@utility no-spinner {
+  appearance: textfield;
+
+  &::-webkit-outer-spin-button,
+  &::-webkit-inner-spin-button {
+    appearance: none;
+    margin: 0;
+  }
+}
+
+.container {
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 16px;
+  max-width: 1352px;
+}
+
+body {
+  font-family: var(--fira);
+}
+
+.swiper-pagination-bullet {
+  background-color: transparent !important;
+  border: 2px solid #fff7;
+  opacity: 1 !important;
+  width: 16px !important;
+  height: 16px !important;
+}
+
+/* Style for the active bullet */
+.swiper-pagination-bullet-active {
+  background-color: #ffffff !important;
+  border-color: #fff;
+}
+
+.shadow-smooth-yellow:hover {
+  box-shadow: 0 0 30px var(--yellow-shadow);
+}
+
+.romb {
+  width: 10px;
+  height: 10px;
+  background-color: #fec80b;
+  clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  display: none !important;
+}
+
+.loader-item {
+  animation: rotate .7s linear infinite;
+}
+
+@media (min-width: 768px) {
+  .swiper-button-next,
+  .swiper-button-prev {
+    display: flex !important;
+  }
+}
+
+@keyframes rotate {
+  from{
+    transform: rotate(0deg);
+  }
+  to{
+    transform: rotate(360deg);
+  }
+}
+
+
