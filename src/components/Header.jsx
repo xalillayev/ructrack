@@ -611,7 +611,7 @@ const Header = () => {
                             {/* RIGHT NAVIGATION */}
                             <div className="flex items-center gap-4">
 
-                                {/* DESKTOP SEARCH */}
+                                {/* desktop search */}
                                 <div
                                     className="items-center hidden lg:flex relative"
                                     ref={searchRef}
@@ -673,7 +673,7 @@ const Header = () => {
                                     )}
                                 </div>
 
-                                {/* MOBILE SEARCH */}
+                                {/* mobile search */}
                                 <div className="flex items-center">
                                     <div
                                         className={`flex items-center absolute left-0 bg-white w-full lg:hidden rounded-full p-3 transition-all ease-in-out duration-300 shadow-md shadow-black/10 ${
@@ -755,7 +755,7 @@ const Header = () => {
                                         />
                                     </motion.button>
 
-                                    {/* CART */}
+                                    {/* card */}
                                     <motion.a
                                         variants={shortFadeUp}
                                         initial={shortFadeUp.hidden}
@@ -777,7 +777,7 @@ const Header = () => {
                                         )}
                                     </motion.a>
 
-                                    {/* FAVORITES */}
+                                    {/* favorites */}
                                     <motion.a
                                         variants={shortFadeUp}
                                         initial={shortFadeUp.hidden}
@@ -799,7 +799,7 @@ const Header = () => {
                                     </motion.a>
                                 </div>
 
-                                {/* LANGUAGE */}
+                                {/* language */}
                                 <motion.div
                                     variants={shortFadeUp}
                                     initial={shortFadeUp.hidden}
@@ -845,7 +845,7 @@ const Header = () => {
                                     )}
                                 </motion.div>
 
-                                {/* SCROLL PHONE BUTTON */}
+                                {/* scroll phone btn */}
                                 <motion.button
                                     variants={slideTop}
                                     initial={slideTop.hidden}
@@ -869,7 +869,7 @@ const Header = () => {
                     </div>
                 </div>
 
-                {/* ================= MEGA MENU ================= */}
+                {/* mega menu */}
 
                 <div
                     className={

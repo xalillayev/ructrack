@@ -10,10 +10,10 @@ i18n.use(initReactI18next).init({
     uz: { translation: uzTranslation },
     en: { translation: enTranslation },
   },
-  lng: "ru", // default language
+  lng: "ru", 
   fallbackLng: "ru",
   interpolation: {
-    escapeValue: false, // react already safes from xss
+    escapeValue: false,
   },
 });
 
