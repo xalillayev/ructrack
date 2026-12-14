@@ -82,7 +82,7 @@ const Reviews = () => {
             <ChevronLeft size={40} strokeWidth={2} />
           </button>
 
-          {/* Rasm */}
+        
           <div
             className="flex flex-col items-center max-w-[90vw] max-h-[90vh]"
             onClick={(e) => e.stopPropagation()}
