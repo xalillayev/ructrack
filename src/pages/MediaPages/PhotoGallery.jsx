@@ -1,5 +1,5 @@
 function EmptyPage() {
-  return null;
+  return 
 }
 
 export default EmptyPage;

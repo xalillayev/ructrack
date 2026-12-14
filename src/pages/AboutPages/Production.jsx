@@ -1,5 +1,9 @@
-function EmptyPage() {
-  return null;
+function Production() {
+  return (
+    <>
+      
+    </>
+  );
 }
 
-export default EmptyPage;
+export default Production;
